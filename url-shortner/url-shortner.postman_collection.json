@@ -1,0 +1,86 @@
+{
+  "info": {
+    "_postman_id": "c038ad3b-53ac-4104-87b9-cab0cb84155b",
+    "name": "url-shortner",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46045911"
+  },
+  "item": [
+    {
+      "name": "Server",
+      "item": [
+        {
+          "name": "Check Server Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "url",
+      "item": [
+        {
+          "name": "GetShortCode",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"original_url\": \"https://www.youtube.com/watch?v=DLN4yfKYTqE&list=RD9a4izd3Rvdw&index=4\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/url",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "url"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "URLRedirect",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/cIyh6vVe6I",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "cIyh6vVe6I"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
