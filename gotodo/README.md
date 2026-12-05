@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # ✅ gotodo
@@ -113,6 +112,3 @@ gotodo/
 - Clear completed tasks in one command
 - Add priorities and due dates
 - Add colored terminal output
-
-
-```
