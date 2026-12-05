@@ -8,7 +8,7 @@ import (
 )
 
 var rootCmd = &cobra.Command{
-	Use:   "todo",
+	Use:   "gotodo",
 	Short: "A simple CLI task manager",
 }
 

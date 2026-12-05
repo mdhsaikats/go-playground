@@ -9,7 +9,7 @@ import (
 
 var deleteCmd = &cobra.Command{
 	Use:   "delete [task ID]",
-	Short: "Delete Task after completed",
+	Short: "Delete a task",
 	Args:  cobra.ExactArgs(1),
 	RunE: func(cmd *cobra.Command, args []string) error {
 		id, err := strconv.Atoi(args[0])
