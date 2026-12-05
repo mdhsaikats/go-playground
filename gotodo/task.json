@@ -3,10 +3,5 @@
     "id": 1,
     "text": "my name is saikat",
     "done": false
-  },
-  {
-    "id": 2,
-    "text": "how are you",
-    "done": true
   }
 ]
